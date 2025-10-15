@@ -16,11 +16,21 @@ body {
 #root {
     display: flex;
     justify-content: center;
+    align-items: top;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
     align-items: center;
+}
+
+header {
     text-align: center;
 }
 
-h1 {
+header h1 {
     font-size: 1.25rem;
     font-weight: 500;
     color: #F9F4DA;
@@ -28,10 +38,83 @@ h1 {
     padding: 0;
 }
 
-p {
+header p {
     margin: 0;
     padding: 0;
     color: #8E8E8E;
     font-size: 0.875rem;
     max-width: 350px;
+}
+
+.status {
+    background-color: #10A95B; /* winning */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-block: 30px;
+    color: #F9F4DA;
+    border-radius: 5px;
+    max-width: 350px;
+    width: 350px;
+}
+
+.status p {
+    margin: 5px;
+}
+
+.status h2 {
+    font-size: 1.25rem;
+    margin: 5px;
+}
+
+section.languages-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.25em;
+    max-width: 350px;
+}
+
+span.language {
+    padding: 4.5px;
+    border-radius: 3px;
+}
+
+section.word-container {
+    margin-block: 1em;
+    display: flex;
+    gap: 3px;
+    justify-content: center;
+}
+
+.word-container span  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.125rem;
+    width: 40px;
+    height: 40px;
+    color: white;
+    background-color: #323232;
+    border-bottom: 2px solid #F9F4DA;
+}
+
+section.keyboard {
+    max-width: 480px;
+    margin-block: 3em;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+section.keyboard button {
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 1rem;
+    background-color: #FCBA29;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #D7D7D7;
+    border-radius: 5px;
 }
